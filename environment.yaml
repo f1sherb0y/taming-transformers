@@ -16,6 +16,8 @@ dependencies:
     - more-itertools==10.7.0
     - omegaconf==2.3.0
     - openai-clip==1.0.1
+    - numpy==2.2.6
+    - scipy==1.16.1
     - opencv-python==4.12.0.88
     - POT==0.9.5
     - pudb==2025.1
