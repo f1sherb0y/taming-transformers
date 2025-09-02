@@ -1,25 +1,25 @@
-name: taming
+name: ldm
 channels:
   - pytorch
+  - nvidia
   - defaults
 dependencies:
-  - python=3.8.5
-  - pip=20.3
-  - cudatoolkit=10.2
-  - pytorch=1.7.0
-  - torchvision=0.8.1
-  - numpy=1.19.2
+  - python=3.11
+  - faiss-gpu
   - pip:
-    - albumentations==0.4.3
-    - opencv-python==4.1.2.30
-    - pudb==2019.2
-    - imageio==2.9.0
-    - imageio-ffmpeg==0.4.2
-    - pytorch-lightning==1.0.8
-    - omegaconf==2.0.0
-    - test-tube>=0.7.5
-    - streamlit>=0.73.1
-    - einops==0.3.0
-    - more-itertools>=8.0.0
-    - transformers==4.3.1
-    - -e .
+    - aiohttp==3.12.15
+    - albumentations==2.0.8
+    - einops==0.8.1
+    - imageio==2.37.0
+    - imageio-ffmpeg==0.6.0
+    - lightning==2.5.4
+    - more-itertools==10.7.0
+    - omegaconf==2.3.0
+    - openai-clip==1.0.1
+    - opencv-python==4.12.0.88
+    - POT==0.9.5
+    - pudb==2025.1
+    - streamlit==1.49.1
+    - torchaudio==2.8.0
+    - torchvision==0.23.0
+    - transformers==4.56.0
